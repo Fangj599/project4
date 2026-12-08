@@ -1,1 +1,183 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pixiv</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+    background: #f5f5f5;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 15px 30px;
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    color: #0096fa;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.search {
+    flex: 1;
+    max-width: 500px;
+    padding: 10px 15px;
+    border-radius: 20px;
+    background: #f2f2f2;
+    color: #888;
+}
+
+main {
+    max-width: 1250px;
+    margin: auto;
+    padding: 25px;
+}
+
+h2 {
+    font-size: 20px;
+    margin: 25px 0 18px;
+}
+
+.new-works {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+}
+
+.recommendations {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.tile {
+    aspect-ratio: 4 / 5;
+    background: #e5e5e5;
+    border-radius: 5px;
+}
+
+.work-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.work {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 18px;
+    padding: 15px;
+    background: white;
+    border-radius: 5px;
+}
+
+.work .tile {
+    aspect-ratio: 4 / 3;
+}
+
+.work-info {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.line {
+    height: 12px;
+    width: 45%;
+    background: #e5e5e5;
+    border-radius: 3px;
+}
+
+@media (max-width: 700px) {
+    .new-works {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .recommendations {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .work {
+        grid-template-columns: 110px 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">pixiv</div>
+    <div class="search">検索</div>
+</header>
+
+<main>
+
+    <h2>あなたの新着</h2>
+
+    <section class="new-works">
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+    </section>
+
+    <h2>おすすめ作品</h2>
+
+    <section class="recommendations">
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+        <div class="tile"></div>
+    </section>
+
+    <section class="work-list">
+        <div class="work">
+            <div class="tile"></div>
+            <div class="work-info">
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+
+        <div class="work">
+            <div class="tile"></div>
+            <div class="work-info">
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+
+        <div class="work">
+            <div class="tile"></div>
+            <div class="work-info">
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+</body>
+</html>
 
